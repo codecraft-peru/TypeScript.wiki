@@ -21,6 +21,8 @@ Go TypeScript
 ***
 Type archive HelloWorld.ts<br>
   console.log('Hello world');<br>
+
+After open console and you type <br>
 tsc HelloWord.ts<br>
 
 
