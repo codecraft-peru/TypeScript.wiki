@@ -17,3 +17,11 @@ Install TypeScript
 
 npm install -g typescript
 
+Go TypeScript
+***
+Type archive HelloWorld.ts
+  console.log('Hello world');
+tsc HelloWord.ts
+
+
+node HelloWord.js
